@@ -1,0 +1,47 @@
+{
+  "articles": 17,
+  "sources": 286,
+  "domains": 124,
+  "top_domains": [
+    {
+      "domain": "sellercentral.amazon.com",
+      "count": 44
+    },
+    {
+      "domain": "youtube.com",
+      "count": 20
+    },
+    {
+      "domain": "linkedin.com",
+      "count": 20
+    },
+    {
+      "domain": "perplexity.ai",
+      "count": 16
+    },
+    {
+      "domain": "reddit.com",
+      "count": 8
+    },
+    {
+      "domain": "myamazonguy.com",
+      "count": 6
+    },
+    {
+      "domain": "developer-docs.amazon.com",
+      "count": 6
+    },
+    {
+      "domain": "aws.amazon.com",
+      "count": 6
+    },
+    {
+      "domain": "sellercentral-europe.amazon.com",
+      "count": 6
+    },
+    {
+      "domain": "bebolddigital.com",
+      "count": 4
+    }
+  ]
+}
